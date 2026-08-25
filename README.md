@@ -1,3 +1,5 @@
+
+
 # Oh My AI Company
 
 **在线浏览：<https://companies.yan5xu.ai>**
@@ -202,6 +204,7 @@ mmx -C "$VAULT" graph query --view company-research-map --center company.browser
 ├── .memex/memex.db          # SQLite：type、field、object、link
 ├── bodies/                  # Markdown body：公司报告、source 摘要、note、method
 ├── assets/                  # 图片、截图、官网素材、研究配图
+├── site/                    # 公开站点、同步脚本与发布配置
 ├── memex.graph-views.json   # Graph v2 视图配置
 ├── AGENTS.md                # 给 AI agent 看的运行手册
 └── README.md                # 给人看的项目说明
